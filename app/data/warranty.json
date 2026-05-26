@@ -1,0 +1,4 @@
+[
+  {"policy": "standard", "duration_months": 24, "coverage": "Manufacturing defects, controller faults, certified charger electronics."},
+  {"policy": "extended", "duration_months": 12, "price": "INR 2,999", "coverage": "Extended electronics coverage and priority technician scheduling."}
+]

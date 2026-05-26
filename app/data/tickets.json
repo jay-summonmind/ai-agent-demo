@@ -1,0 +1,62 @@
+[
+  {
+    "session_id": "ses_3447627dc372442ba9e05fa6967694d3",
+    "serial_number": "EV123",
+    "issue_type": "slow_charging",
+    "service_type": "in_house",
+    "customer_name": null,
+    "email": "jayram.10125@gmail.com",
+    "phone": null,
+    "address": "gurugram sector 39",
+    "city": null,
+    "notes": "Created by AI support workflow",
+    "ticket_id": "EVT-02697854",
+    "status": "created",
+    "created_at": "2026-05-25T18:00:28.065394"
+  },
+  {
+    "session_id": "ses_237cf652e2b84403a9828c6ea2dd946a",
+    "serial_number": "EV123",
+    "issue_type": "no_charging",
+    "service_type": "on_site",
+    "customer_name": null,
+    "email": "jayram.10125@gmail.com",
+    "phone": null,
+    "address": null,
+    "city": "Gurgaon",
+    "notes": "Created by AI support workflow",
+    "ticket_id": "EVT-D7683065",
+    "status": "created",
+    "created_at": "2026-05-26T05:50:57.644031"
+  },
+  {
+    "session_id": "ses_237cf652e2b84403a9828c6ea2dd946a",
+    "serial_number": "EV123",
+    "issue_type": "general",
+    "service_type": "in_house",
+    "customer_name": null,
+    "email": "jayram.10125@gmail.com",
+    "phone": null,
+    "address": "Gurgaon Sector 39",
+    "city": null,
+    "notes": "Created by AI support workflow",
+    "ticket_id": "EVT-35211792",
+    "status": "created",
+    "created_at": "2026-05-26T06:04:44.704263"
+  },
+  {
+    "session_id": "ses_111fca78c87348d09a7593ed3f92986e",
+    "serial_number": "EV123",
+    "issue_type": "slow_charging",
+    "service_type": "in_house",
+    "customer_name": null,
+    "email": "abc@gmail.com",
+    "phone": null,
+    "address": "kjuyhr",
+    "city": null,
+    "notes": "Created by AI support workflow",
+    "ticket_id": "EVT-15EABD7E",
+    "status": "created",
+    "created_at": "2026-05-26T06:43:41.759200"
+  }
+]

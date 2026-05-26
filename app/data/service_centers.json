@@ -1,0 +1,6 @@
+[
+  {"city": "Gurgaon", "name": "VoltEdge Gurgaon Hub", "address": "Sector 44, Gurgaon", "hours": "10 AM - 6 PM"},
+  {"city": "Delhi", "name": "VoltEdge Delhi Service", "address": "Okhla Phase II, Delhi", "hours": "10 AM - 6 PM"},
+  {"city": "Noida", "name": "VoltEdge Noida Care", "address": "Sector 62, Noida", "hours": "10 AM - 6 PM"},
+  {"city": "Chandigarh", "name": "VoltEdge Chandigarh Support", "address": "Industrial Area Phase I, Chandigarh", "hours": "10 AM - 6 PM"}
+]

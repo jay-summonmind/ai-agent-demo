@@ -1,0 +1,23 @@
+[
+  {
+    "serial_number": "EV123",
+    "product_name": "VoltEdge Fast EV Charger 7.4kW",
+    "purchase_date": "2025-01-01",
+    "warranty_expiry": "2027-01-01",
+    "city": "Gurgaon"
+  },
+  {
+    "serial_number": "EV456",
+    "product_name": "VoltEdge Home Charger 11kW",
+    "purchase_date": "2024-03-15",
+    "warranty_expiry": "2026-03-15",
+    "city": "Delhi"
+  },
+  {
+    "serial_number": "EV789",
+    "product_name": "VoltEdge Fleet Charger 22kW",
+    "purchase_date": "2023-08-20",
+    "warranty_expiry": "2025-08-20",
+    "city": "Noida"
+  }
+]

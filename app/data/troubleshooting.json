@@ -1,0 +1,27 @@
+[
+  {
+    "issue_type": "no_charging",
+    "label": "No Charging",
+    "steps": ["Check the power cable and make sure it is not physically damaged.", "Check the wall socket or MCB supply.", "Try another socket if available.", "Check the LED indicator and note the color."]
+  },
+  {
+    "issue_type": "slow_charging",
+    "label": "Slow Charging",
+    "steps": ["Confirm the vehicle charging limit is not restricted.", "Use the original charger cable.", "Check socket temperature and supply rating.", "Restart charger and try again."]
+  },
+  {
+    "issue_type": "physically_damaged",
+    "label": "Physically Damaged",
+    "steps": ["Stop using the charger immediately.", "Do not touch exposed wiring.", "Take a clear photo for the technician.", "Proceed to repair booking."]
+  },
+  {
+    "issue_type": "charger_not_working",
+    "label": "Charger Not Working",
+    "steps": ["Power-cycle the charger.", "Check the LED indicator.", "Try another compatible vehicle if possible.", "Check the input socket."]
+  },
+  {
+    "issue_type": "fan_issue",
+    "label": "Fan Issue",
+    "steps": ["Check whether vents are blocked.", "Let the charger cool for 10 minutes.", "Restart charging at a lower load.", "Book service if the fan noise continues."]
+  }
+]
