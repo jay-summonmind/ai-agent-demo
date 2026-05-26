@@ -35,5 +35,3 @@ app = create_app()
 
 
 
-# OPENAI_API_KEY = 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
-# hey gen api key = sk_V2_hgu_kUBlRzW4aYY_1qxD94zogkYqLwYaJrd1F1WHAfrw3mWZ
